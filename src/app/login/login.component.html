@@ -1,0 +1,12 @@
+<div class="container mt-5">
+    <div class="card" style="padding: 20px;">
+        <form #logiForm="ngForm" (ngSubmit) = "login(logiForm)">
+            <input class="form-control mb-3" ngModel type="text" name="userName" id="userName"
+                placeholder="Enter your username">
+            <input class="form-control mb-3" ngModel type="password" name="password" id="password"
+                placeholder="Enter your password">
+            <input class="form-control mb-3 btn btn-outline-primary rounded-0" type="submit" value="Login">
+        </form>
+
+    </div>
+</div>
